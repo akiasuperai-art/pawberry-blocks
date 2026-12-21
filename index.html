@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="base-uri 'none'; object-src 'none'; connect-src 'self' blob: data:; img-src 'self' blob: data:; media-src 'self' blob: data:; font-src 'self' blob: data:; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob:; worker-src 'self' blob:; frame-src 'none'">
+
+  <title>Pawberry Blocks</title>
+
+  
+  <meta name="viewport"
+        content="width=device-width,user-scalable=no,initial-scale=1,minimum-scale=1,maximum-scale=1,minimal-ui=true"/>
+
+  
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="format-detection" content="telephone=no">
+
+  
+  <meta name="renderer" content="webkit"/>
+  <meta name="force-rendering" content="webkit"/>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+  <meta name="msapplication-tap-highlight" content="no">
+
+  
+  <meta name="full-screen" content="yes"/>
+  <meta name="x5-fullscreen" content="true"/>
+  <meta name="360-fullscreen" content="true"/>
+
+  
+  
+  <meta name="x5-page-mode" content="app">
+
+  
+  
+
+  <link rel="stylesheet" type="text/css" href="style.css"/>
+
+<link rel="preload" as="fetch" href="./assets/play-50e37c3a30abe755.bin" crossorigin="anonymous">
+<link rel="preload" as="fetch" href="./assets/cat-media/native/52/52f4b401-abea-40d5-9d24-ae7d3b3bfa36.m4a" crossorigin="anonymous">
+<link rel="preload" as="fetch" href="./assets/cat-media/native/8d/8d2f86e7-56ea-4e9d-9091-01482607d203.m4a" crossorigin="anonymous">
+</head>
+<body><style>
+.bakery-loading {
+  --painting:url('./assets/resources/native/4e/4e128111-b83c-46ab-99ee-852868cb4918.jpg');
+  position:fixed; inset:0; z-index:1000; overflow:hidden; pointer-events:none;
+  background:#FFE7B9; color:#653520; font:650 14px sans-serif;
+}
+.bakery-loading::before,.bakery-loading::after,.bakery-loading>i {
+  position:absolute; content:""; left:0; right:0; background:var(--painting) no-repeat;
+}
+.bakery-loading::before { top:0; height:22.1%; background-position:center top; background-size:100% 500.36364%; }
+@media(min-aspect-ratio:5357/10000){ .bakery-loading::before { height:81.1%; } }
+.bakery-loading::after { top:min(80.9%,calc(22% + 110.13148vw - 1px)); bottom:0; background-position:center bottom; background-size:100% 344%; }
+.bakery-loading>i {
+  z-index:1; margin:auto; top:22%; width:min(100%,53.57233vh); height:min(110.13148vw,59%);
+  background-position:center 40.74074%; background-size:100% 196.29101%;
+}
+.bakery-loading>b {
+  position:absolute; z-index:2; top:13.5%; left:50%; transform:translate(-50%,-50%);
+  width:min(70%,33vh); height:min(30.33333vw,14.3vh); overflow:hidden;
+}
+.bakery-loading>b>img { width:100%; height:auto; display:block; }
+.bakery-loading>span:empty,.bakery-loading>p:empty { display:none; }
+.bakery-loading>span,.bakery-loading>p {
+  position:absolute; z-index:2; left:50%; top:90%; transform:translate(-50%,-50%);
+  padding:5px 20px; margin:0; border-radius:24px; background:#FFF8E3; border-bottom:3px solid #F2694B;
+  white-space:nowrap; letter-spacing:1px;
+}
+
+@media (min-aspect-ratio: 6/5) {
+  .bakery-loading {background:#ffe7b9 url('./assets/bakery-b5de03620eb0.webp') center center/cover no-repeat}
+  .bakery-loading::before,.bakery-loading::after,.bakery-loading>i { display:none }
+  .bakery-loading>b,.bakery-loading>span,.bakery-loading>p {
+    left:min(82%,calc(50% + max(23.5vw,41.75vh)))
+  }
+  .bakery-loading>b {top:31%;width:min(31vw,48vh);height:min(13.4333vw,20.8vh);overflow:hidden}
+  .bakery-loading>span,.bakery-loading>p {top:58%;letter-spacing:0;font-size:clamp(12px,2.4vh,19px);padding:7px 14px}
+}
+</style><div class="bakery-loading" id="startup-cover" role="status" aria-live="polite"><i aria-hidden="true"></i><b><img src="./assets/resources/native/f4/f42b39fd-b62e-490d-b7b8-7db2597f41ec.png" alt="Pawberry Blocks"></b><span data-status></span></div>
+  <div id="GameDiv" cc_exact_fit_screen="true">
+      <div id="Cocos3dGameContainer">
+        <canvas id="GameCanvas" oncontextmenu="event.preventDefault()" tabindex="99"></canvas>
+      </div>
+    </div>
+  
+
+
+
+<script src="src/polyfills.bundle.js" charset="utf-8"> </script>
+
+
+
+<script src="src/system.bundle.js" charset="utf-8"> </script>
+
+
+<script src="src/import-map.json" type="systemjs-importmap" charset="utf-8"> </script>
+
+<script>
+    System.import('./index.js').catch(function(err) { console.error(err); })
+</script>
+
+</body>
+</html>
