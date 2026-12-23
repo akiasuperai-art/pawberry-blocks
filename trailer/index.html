@@ -77,6 +77,8 @@
     if (via === 'shop' || via === 'devlog') {
       document.querySelector('main a').href = '../?src=itch&campaign=' +
         (via === 'shop' ? 'invite09' : 'invite10')
+    } else if (/^(reddit0[5-9]|invite1[2-9]|x0[1-5])$/.test(via)) {
+      document.querySelector('main a').href = '../?src=' + via.slice(0, -2) + '&campaign=' + via
     }
   </script>
 </body>
