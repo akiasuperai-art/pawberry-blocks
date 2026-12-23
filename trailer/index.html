@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#130d17">
+  <title>Pawberry Blocks · Six lines in one move</title>
+  <meta name="description" content="Three rows. Three columns. One pink square. Spot the six-line clear in this nine-second trailer, then play Pawberry Blocks free in your browser.">
+  <meta property="og:title" content="Pawberry Blocks · Six lines in one move">
+  <meta property="og:description" content="Can you spot the six-line clear? Watch nine seconds of gameplay, then try it yourself.">
+  <meta property="og:type" content="video.other">
+  <meta property="og:url" content="https://akiasuperai-art.github.io/pawberry-blocks/trailer/">
+  <meta property="og:image" content="https://img.itch.zone/aW1hZ2UvNTY5MzM2Mi8zNDU2MDU5MC5naWY=/original/fMq2k6.gif">
+  <meta property="og:image:alt" content="A giant cat paw clears four lines in Pawberry Blocks.">
+  <meta property="og:video" content="https://akiasuperai-art.github.io/pawberry-blocks/trailer/Pawberry-Overdrive.mp4">
+  <meta property="og:video:type" content="video/mp4">
+  <style>
+    body {
+      --screen: 100vh;
+      --top: max(6px, env(safe-area-inset-top));
+      --bottom: max(10px, env(safe-area-inset-bottom));
+      --side: max(6px, env(safe-area-inset-left), env(safe-area-inset-right));
+      --gap: clamp(8px, 1.5vh, 16px);
+      --button: 48px;
+      box-sizing: border-box;
+      margin: 0;
+      height: var(--screen);
+      padding: var(--top) var(--side) var(--bottom);
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      place-items: center;
+      background: radial-gradient(ellipse at 50% 42%, #302036, #130d17 74%);
+      color-scheme: dark;
+    }
+    @supports (height: 100dvh) { body { --screen: 100dvh; } }
+    main {
+      --space: calc(var(--screen) - var(--top) - var(--bottom) - var(--button) - var(--gap));
+      width: min(100%, calc(var(--space) * 9 / 16));
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      justify-items: center;
+      gap: var(--gap);
+    }
+    video {
+      display: block;
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      object-fit: contain;
+      border-radius: 12px;
+      background: #09070b;
+      box-shadow: 0 6px 28px #08050a88;
+    }
+    a {
+      display: grid;
+      place-items: center;
+      width: clamp(124px, 100%, 320px);
+      min-height: var(--button);
+      font: 750 18px/1.2 system-ui, sans-serif;
+      text-decoration: none;
+      white-space: nowrap;
+      border-radius: 999px;
+      color: #36162b;
+      background: #ffd2d7;
+    }
+    a:hover { background: #ffe1e4; }
+    a:focus-visible { outline: 3px solid white; outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <main>
+    <video src="Pawberry-Overdrive.mp4" controls autoplay muted playsinline loop
+      aria-label="Pawberry Blocks gameplay trailer showing three, four and six lines cleared in a move"></video>
+    <a href="../?src=invite&amp;campaign=invite11">Play free</a>
+  </main>
+  <script>
+    const via = new URLSearchParams(location.search).get('via')
+    if (via === 'shop' || via === 'devlog') {
+      document.querySelector('main a').href = '../?src=itch&campaign=' +
+        (via === 'shop' ? 'invite09' : 'invite10')
+    }
+  </script>
+</body>
+</html>
